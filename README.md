@@ -12,11 +12,11 @@
 
 ### Selected work
 
-**[GG Tank Watch](https://github.com/Mike-E-Log/gg-tank-watch)** is a civic emergency archive I built during a real May 2026 chemical-tank evacuation (~50,000 residents; [Wikipedia](https://en.wikipedia.org/wiki/Garden_Grove_chemical_leak), [NPR](https://www.npr.org/2026/05/24/nx-s1-5833165/california-chemical-tank-malfunction-leak-explode-emergency-evacuate)). While it ran, an LLM (Claude, with web search) summarized official and news updates every 30 minutes. A consumer-facing AI system with guardrails enforced by code and tests, not prompting:
+**[GG Tank Watch](https://github.com/Mike-E-Log/gg-tank-watch)** is a civic emergency archive I built during a real May 2026 chemical-tank evacuation (~50,000 residents; [Wikipedia](https://en.wikipedia.org/wiki/Garden_Grove_chemical_leak), [NPR](https://www.npr.org/2026/05/24/nx-s1-5833165/california-chemical-tank-malfunction-leak-explode-emergency-evacuate)). While it ran, an LLM (Claude, with web search) summarized official and news updates every 20 to 30 minutes. An AI system with guardrails enforced by code and tests, not prompting:
 
 - **What if the AI got something wrong?** The design assumed it would. The AI only wrote drafts — a separate, tested program checked every one and controlled what reached the page. And the page never told people what to do: at most, it pointed readers to official sources.
-- **The asymmetry that matters.** A false all-clear is catastrophic; a false alarm is survivable. So danger *downgrades* need ≥2 sources (including an official agency), while *upgrades* fire on one. Enforced in code, never asked of a model.
-- **A [behavioral test harness](https://github.com/Mike-E-Log/gg-tank-watch/actions/workflows/eval.yml)** — grown from a red-team analysis of 12 real failure modes, green in CI — catches drift from the safety contract (fabricated sources, authored directives, stale data) before it ships, not after.
+- **The asymmetry that matters.** A false all-clear is catastrophic; a false alarm is survivable. So the code held back "evacuation lifted" unless the AI listed at least two sources, one of them official.
+- **[Automated tests](https://github.com/Mike-E-Log/gg-tank-watch/actions/workflows/eval.yml) must pass before a code change can go in.** They grew from a list of ways the page could fail or mislead people.
 
 > **Start here (main repo)** → [gg-tank-watch](https://github.com/Mike-E-Log/gg-tank-watch)
 >
@@ -46,7 +46,7 @@ Three essays on AI evaluation, from practice — [mikeilog.com/writing](https://
 **Closed without a fix**
 
 - **[Claude Code](https://github.com/anthropics/claude-code)**
-  - Reported and diagnosed [session-bloat bug #61613](https://github.com/anthropics/claude-code/issues/61613) in the Read tool's binary-file serialization path (root cause + fix sketch)
+  - Found that it saved every picture or PDF it opened twice in the chat's history file. Reported the cause and a possible fix in [#61613](https://github.com/anthropics/claude-code/issues/61613)
 
 **Fix shipped, credited**
 
