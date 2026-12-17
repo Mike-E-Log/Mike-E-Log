@@ -50,7 +50,7 @@ Three essays on AI evaluation, from practice — [mikeilog.com/writing](https://
 
 **Superseded (fix shipped upstream)**
 
-- **[gstack](https://github.com/garrytan/gstack)** PR [#1822](https://github.com/garrytan/gstack/pull/1822): security fix (the extension handed its localhost auth token to content-script `getPort` callers), validated by a repo contributor; closed as superseded by the maintainer's broader reimplementation in commit [008dd65](https://github.com/garrytan/gstack/commit/008dd65b1fc3df8af618408f5aea37a24dcea411) (v1.64.0.0), which cites the PR. Credit correction requested in [#3054](https://github.com/garrytan/gstack/issues/3054).
+- **[gstack](https://github.com/garrytan/gstack)** PR [#1822](https://github.com/garrytan/gstack/pull/1822): security fix (the extension handed its localhost auth token to content-script `getPort` callers), validated by a repo contributor; closed as superseded by the maintainer's broader reimplementation in commit [008dd65](https://github.com/garrytan/gstack/commit/008dd65b1fc3df8af618408f5aea37a24dcea411) (v1.64.0.0), which cites the PR. Credit corrected in v1.91.34.0 ([#3054](https://github.com/garrytan/gstack/issues/3054)).
 
 ---
 
