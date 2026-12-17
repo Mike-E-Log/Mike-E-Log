@@ -51,10 +51,7 @@ Three essays on AI evaluation, from practice — [mikeilog.com/writing](https://
 **Fix shipped, credited**
 
 - **[gstack](https://github.com/garrytan/gstack)** PR [#1554](https://github.com/garrytan/gstack/pull/1554): fix shipped in squash commit [7ca04d8](https://github.com/garrytan/gstack/commit/7ca04d8ef03db07764bef66c4252bf7a1699ffec), credited in the v1.42.0.0 release wave ([#1594](https://github.com/garrytan/gstack/pull/1594))
-
-**Superseded (fix shipped upstream)**
-
-- **[gstack](https://github.com/garrytan/gstack)** PR [#1822](https://github.com/garrytan/gstack/pull/1822): security fix (the extension handed its localhost auth token to content-script `getPort` callers), validated by a repo contributor; closed as superseded by the maintainer's broader reimplementation in commit [008dd65](https://github.com/garrytan/gstack/commit/008dd65b1fc3df8af618408f5aea37a24dcea411) (v1.64.0.0), which cites the PR. Credit corrected in v1.91.34.0 ([#3054](https://github.com/garrytan/gstack/issues/3054)).
+- **[gstack](https://github.com/garrytan/gstack)** PR [#1822](https://github.com/garrytan/gstack/pull/1822): found that its browser extension gave a secret key to scripts running inside web pages, and sent a fix. The maintainer shipped a broader version in v1.64.0.0 and credited me in the changelog ([#3054](https://github.com/garrytan/gstack/issues/3054)).
 
 ---
 
