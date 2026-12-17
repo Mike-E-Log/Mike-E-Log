@@ -24,8 +24,6 @@
 >
 > **Safety testing & evidence** → [gg-tank-watch/docs](https://github.com/Mike-E-Log/gg-tank-watch/tree/main/docs)
 
-**[Business Scenario Judge](https://github.com/Mike-E-Log/business-scenario-judge)** — Can you trust an AI to grade another AI? This repo checks. 60 blind rulings by hand, a held-out set, kappa, and an honest null result.
-
 ---
 
 ### Writing
