@@ -41,10 +41,14 @@ Three essays on AI evaluation, from practice — [mikeilog.com/writing](https://
 **Open**
 
 - **[Claude Code](https://github.com/anthropics/claude-code)**
-  - Reported and diagnosed [session-bloat bug #61613](https://github.com/anthropics/claude-code/issues/61613) in the Read tool's binary-file serialization path (root cause + fix sketch)
-  - Added a reproduction, render-only proof, and fix direction to [scrollback-duplication #51828](https://github.com/anthropics/claude-code/issues/51828#issuecomment-4567557135)
+  - Added repro steps, a render-only proof, and fix direction to [scrollback-duplication #51828](https://github.com/anthropics/claude-code/issues/51828#issuecomment-4567557135)
 
-**Merged**
+**Closed without a fix**
+
+- **[Claude Code](https://github.com/anthropics/claude-code)**
+  - Reported and diagnosed [session-bloat bug #61613](https://github.com/anthropics/claude-code/issues/61613) in the Read tool's binary-file serialization path (root cause + fix sketch)
+
+**Fix shipped, credited**
 
 - **[gstack](https://github.com/garrytan/gstack)** PR [#1554](https://github.com/garrytan/gstack/pull/1554): fix shipped in squash commit [7ca04d8](https://github.com/garrytan/gstack/commit/7ca04d8ef03db07764bef66c4252bf7a1699ffec), credited in the v1.42.0.0 release wave ([#1594](https://github.com/garrytan/gstack/pull/1594))
 
