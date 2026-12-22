@@ -1,7 +1,7 @@
 <h2 align="center">Mike Ilog · AI Engineer · LLM & Agent Evaluation</h2>
 
 <p align="center">
-  <em>I direct AI agents to build workflows a business can trust. I use human judgment to set the rules, AI and deterministic code check for mistakes, and I review the results.</em>
+  <em>I direct AI agents to build workflows a business can trust, using clear rules, code and AI checks, and human review to catch mistakes before production.</em>
 </p>
 
 ---
