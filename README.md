@@ -1,28 +1,32 @@
 <h2 align="center">Mike Ilog · AI Engineer · LLM & Agent Evaluation</h2>
 
 <p align="center">
-  <em>I build AI systems that hold up in real use — and the evaluations that prove it.</em>
-</p>
-
-<p align="center">
-  I design the evals and safety rules and direct AI coding agents to build the code.
+  <em>I direct AI agents to build workflows a business can trust. I use human judgment to set the rules, AI and deterministic code check for mistakes, and I review the results.</em>
 </p>
 
 ---
 
 ### Selected work
 
-**[GG Tank Watch](https://github.com/Mike-E-Log/gg-tank-watch)** is a civic emergency archive I built during a real May 2026 chemical-tank evacuation (~50,000 residents; [Wikipedia](https://en.wikipedia.org/wiki/Garden_Grove_chemical_leak), [NPR](https://www.npr.org/2026/05/24/nx-s1-5833165/california-chemical-tank-malfunction-leak-explode-emergency-evacuate)). While it ran, an LLM (Claude, with web search) summarized official and news updates every 20 to 30 minutes. An AI system with guardrails enforced by code and tests, not prompting:
+**[GG Tank Watch](https://github.com/Mike-E-Log/gg-tank-watch)** is an automated AI news workflow I built during a real May 2026 chemical-tank evacuation (~50,000 residents; [Wikipedia](https://en.wikipedia.org/wiki/Garden_Grove_chemical_leak), [NPR](https://www.npr.org/2026/05/24/nx-s1-5833165/california-chemical-tank-malfunction-leak-explode-emergency-evacuate)). While it ran, an LLM (Claude, with web search) summarized official and news updates every 20 to 30 minutes. An AI system with guardrails enforced by code and tests, not prompting:
 
 - **What if the AI got something wrong?** The design assumed it would. The AI only wrote drafts — a separate, tested program checked every one and controlled what reached the page. And the page never told people what to do: at most, it pointed readers to official sources.
-- **The asymmetry that matters.** A false all-clear is catastrophic; a false alarm is survivable. So the code held back "evacuation lifted" unless the AI listed at least two sources, one of them official.
+- **I made the judgment calls.** I removed a feature that told people whether their address was safe, because that call belongs to the fire authority.
+- **It says what it cannot do.** I published a list of mistakes the page could still miss, so anyone can see its limits.
 - **[Automated tests](https://github.com/Mike-E-Log/gg-tank-watch/actions/workflows/eval.yml) must pass before a code change can go in.** They grew from a list of ways the page could fail or mislead people.
+
+The same pattern fits a business that wants AI to watch many sources and report only what passes checks.
 
 > **Start here (main repo)** → [gg-tank-watch](https://github.com/Mike-E-Log/gg-tank-watch)
 >
 > **Live Website** → [ggtankwatch.org](https://ggtankwatch.org)
 >
 > **Safety testing & evidence** → [gg-tank-watch/docs](https://github.com/Mike-E-Log/gg-tank-watch/tree/main/docs)
+
+**Also built** (private repos):
+
+- **MetaCrave** is a live AI food assistant with a SQL database. Separate code screens its dish suggestions against the user's saved allergies and food rules.
+- **A grading tool** where Claude, GPT and Gemini score the same text, and it flags where they disagree.
 
 ---
 
